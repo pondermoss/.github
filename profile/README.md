@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/wonderbound/.github/main/assets/wonderbound-logo.jpg" alt="Wonderbound Labs Logo" width="260" style="border-radius: 24px;" />
+  <img src="https://github.com/pondermoss/.github/blob/main/assets/pondermoss-logo.jpg" alt="Pondermoss Labs Logo" width="260" style="border-radius: 24px;" />
 
   # ✨ Pondermoss Labs
   **Where Quiet Curiosity Meets Thoughtful Software**
